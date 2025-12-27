@@ -1,0 +1,35 @@
+# Virtual environments
+venv/
+env/
+ENV/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Data & ML artifacts
+data/
+models/
+checkpoints/
+logs/
+*.pth
+*.ckpt
+*.h5
+*.pb
+
+# Audio files
+*.wav
+*.mp3
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
